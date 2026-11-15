@@ -1,0 +1,132 @@
+:root {
+  // common
+  --ct-body-font: "Be Vietnam Pro", sans-serif;
+  --ct-body-color: var(--ct-grey-700);
+  --ct-heading-font: "Be Vietnam Bro";
+  --ct-link-color: var(--ct-primary-600);
+
+  //panel
+  --ct-sidemenu-width: 350px;
+  --ct-sidemenu-mobile-width: 350px;
+  --ct-header-height: 50px;
+  --ct-overlay: rgb(0 0 0 / 20%);
+
+
+  // sidemenu
+  --ct-sidemenu-item-height: 2.5rem;
+
+
+  // breadcrumb
+  --ct-breadcrumb-label-color: var(--ct-grey-500);
+  --ct-breadcrumb-icon-color: var(--ct-grey-400);
+
+  // card
+  --ct-card-bg: #fff;
+  --ct-card-corner: 12px;
+  --ct-card-shadow: 0 1px 3px 0 rgba(0,0,0,0.06), 0 0 0 1px #ECECEE;
+
+  // button
+  --ct-primary-button-default-bg-color: var(--ct-primary-600);
+  --ct-primary-button-default-fg-color: var(--ct-white);
+  --ct-primary-button-hover-bg-color: var(--ct-primary-500);
+
+  --ct-secondary-button-default-bg-color: var(--ct-white);
+  --ct-secondary-button-default-fg-color: var(--ct-grey-800);
+  --ct-secondary-button-default-border-color: var(--ct-grey-200);
+  --ct-secondary-button-hover-bg-color: var(--ct-grey-100);
+
+  --ct-danger-button-default-bg-color: var(--ct-danger-600);
+  --ct-danger-button-default-fg-color: var(--ct-white);
+  --ct-danger-button-hover-bg-color: var(--ct-danger-500);
+
+  // text-input
+  --ct-text-input-border-shadow: 0 1px 3px 0 rgba(0,0,0,0.06), 0 0 0 1px var(--ct-grey-200);
+  --ct-text-input-border-radius: var(--ct-round-corner-md);
+  --ct-text-input-padding-horizontal: 1em;
+  --ct-text-input-padding-vertical: 0.7em;
+
+  // =====================
+  // =       COLOR       =
+  // =====================
+  --ct-black: #000;
+  --ct-white: #fff;
+
+  // Primary
+  --ct-primary-50:  #FFFBF3;
+  --ct-primary-100: #FDECCE;
+  --ct-primary-200: #FBD89D;
+  --ct-primary-300: #F9C56D;
+  --ct-primary-400: #F7B13C;
+  --ct-primary-500: #F59E0B;
+  --ct-primary-600: #D97706;
+  --ct-primary-700: #A85923;
+  --ct-primary-800: #623F04;
+  --ct-primary-900: #312002;
+
+  // Grey
+  --ct-grey-50:  #F9FAFB;
+  --ct-grey-100: #F3F4F6;
+  --ct-grey-200: #E5E7EB;
+  --ct-grey-300: #D1D5DB;
+  --ct-grey-400: #9CA3AF;
+  --ct-grey-500: #6B7280;
+  --ct-grey-600: #4B5563;
+  --ct-grey-700: #374151;
+  --ct-grey-800: #1F2937;
+  --ct-grey-900: #111827;
+
+  // Danger
+  --ct-danger-50: #FFF1F2;
+  --ct-danger-100: #FDD9DF;
+  --ct-danger-200: #FBB2BF;
+  --ct-danger-300: #F88C9E;
+  --ct-danger-400: #F6657E;
+  --ct-danger-500: #F43F5E;
+  --ct-danger-600: #E11C48;
+  --ct-danger-700: #B4173A;
+  --ct-danger-800: #621926;
+  --ct-danger-900: #310D13;
+
+  --ct-shadow-xs: 0 0.5px 2px 0 rgba(0,0,0,0.05);
+
+  // =====================
+  // =       DIMENS      =
+  // =====================
+
+  --ct-dimen-xs: 0.5rem;
+  --ct-dimen-sm: 0.75rem;
+  --ct-dimen-md: 1rem;
+  --ct-dimen-lg: 1.5rem;
+  --ct-dimen-xl: 1.75rem;
+  --ct-dimen-xxl: 2rem;
+
+  --ct-dimen-2xxl: 4rem;
+
+  --ct-round-corner-sm: 8px;
+  --ct-round-corner-md: 10px;
+  --ct-round-corner-lg: 8px;
+
+  --ct-padding-sm: 0.25em;
+  --ct-padding-md: 0.5em;
+
+
+  // ====================
+  // =      SCREEN      =
+  // ====================
+  --ct-screen-lg: 700px;
+  --ct-screen-md: 400px;
+  --ct-screen-sm: 300px;
+}
+
+.dark-theme {
+  --ct-primary-50:  #FFFBF3;
+  --ct-primary-100: #FDECCE;
+  --ct-primary-200: #FBD89D;
+  --ct-primary-300: #F9C56D;
+  --ct-primary-400: #F7B13C;
+  --ct-primary-500: #D97706;
+  --ct-primary-600: #F59E0B;
+  --ct-primary-700: #A85923;
+  --ct-primary-800: #623F04;
+  --ct-primary-900: #312002;
+}

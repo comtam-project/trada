@@ -1,0 +1,8 @@
+[workspace]
+resolver = "3"
+members = [
+  "comtam-identity", "comtam-authorization",
+  "trada",
+]
+
+default-members = [ "trada" ]

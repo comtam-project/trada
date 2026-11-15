@@ -1,0 +1,29 @@
+.ct-text-input {
+  box-shadow: var(--ct-text-input-border-shadow);
+  border-radius: var(--ct-text-input-border-radius);
+  background-color: var(--ct-white);
+  padding: var(--ct-text-input-padding-vertical) var(--ct-text-input-padding-horizontal);
+  font-size: inherit;
+
+  &:focus {
+    -webkit-box-shadow: inset 0px 0px 0px 2px var(--ct-primary-600), var(--ct-shadow-xs);
+    -moz-box-shadow: inset 0px 0px 0px 2px var(--ct-primary-600), var(--ct-shadow-xs);
+    box-shadow: inset 0px 0px 0px 2px var(--ct-primary-600), var(--ct-shadow-xs);
+  }
+
+  &:invalid {
+    -webkit-box-shadow: inset 0px 0px 0px 1px var(--ct-danger-600), var(--ct-shadow-xs);
+    -moz-box-shadow: inset 0px 0px 0px 1px var(--ct-danger-600), var(--ct-shadow-xs);
+    box-shadow: inset 0px 0px 0px 1px var(--ct-danger-600), var(--ct-shadow-xs);
+  }
+
+  &:disabled {
+    background-color: var(--ct-grey-50);
+  }
+
+  &.invalid {
+    -webkit-box-shadow: inset 0px 0px 0px 1px var(--ct-danger-600), var(--ct-shadow-xs);
+    -moz-box-shadow: inset 0px 0px 0px 1px var(--ct-danger-600), var(--ct-shadow-xs);
+    box-shadow: inset 0px 0px 0px 1px var(--ct-danger-600), var(--ct-shadow-xs);
+  }
+}
