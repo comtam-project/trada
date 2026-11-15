@@ -2,7 +2,7 @@
 resolver = "3"
 members = [
   "comtam-identity", "comtam-authorization",
-  "trada",
+  "trada", "trada-rss",
 ]
 
 default-members = [ "trada" ]
